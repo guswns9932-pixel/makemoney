@@ -1,0 +1,9 @@
+# Tool01 Demo 실행에 필요한 Python 패키지
+# Windows + Microsoft PowerPoint Desktop 환경에서 설치/실행한다.
+
+openpyxl>=3.1
+python-pptx>=1.0
+pywin32>=306 ; sys_platform == "win32"
+
+# 테스트용 (선택)
+pytest>=7.0
