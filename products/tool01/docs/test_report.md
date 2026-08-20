@@ -64,3 +64,14 @@ Pre-Acceptance 수정 후 전체 테스트를 다시 실행했다.
 - Xvfb: **39 passed, 1 skipped**
 
 PowerPoint COM 실기 항목은 Windows Acceptance Test 전까지 미검증 상태를 유지한다.
+
+---
+
+## 재확인 (2026-08-20, v4 세션)
+
+Windows Acceptance Test(W01~W09) 착수 목적의 별도 세션에서 Regression을 재실행해 재확인했다.
+
+- headless: **36 passed, 4 skipped** — Baseline과 완전 일치, Regression 없음.
+- Xvfb: **39 passed, 1 skipped** — Baseline과 완전 일치, Regression 없음.
+
+또한 이 재확인 세션은 Claude Code 클라우드 원격 실행 환경(Linux 컨테이너)이며 Windows OS/Microsoft PowerPoint Desktop/pywin32가 전혀 없어 W01~W09를 실행할 수 없음을 직접 확인했다(`platform.system()` → `Linux`, `win32com` import 불가, `ctypes.windll` 없음). 이 계정에 연결된 다른 Claude Code Remote 환경에도 Windows 환경은 없다. W01~W09는 사용자의 실제 Windows PC에서 수행해야 하며, 상세는 `docs/results/tool01_demo_v4_result.md` 참고.
