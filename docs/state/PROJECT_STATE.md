@@ -92,6 +92,10 @@ GUI 테스트는 `DISPLAY` 문자열 존재 여부가 아니라 실제 Tk 연결
 
 자동 테스트 통과는 Windows + PowerPoint 실제 PDF 생성 검증을 의미하지 않는다.
 
+## 재확인 이력 (2026-08-20, v4 세션)
+
+Windows Acceptance Test 착수 목적의 별도 세션에서 Regression을 재실행해 Baseline(headless 36/4, Xvfb 39/1)과 완전 일치함을 재확인했다(Regression 없음). 단, 해당 세션은 Claude Code 클라우드 원격 실행 환경(Linux 컨테이너)으로 Windows OS/Microsoft PowerPoint Desktop/pywin32가 없어 W01~W09를 실행할 수 없음을 직접 확인했으며, 이 계정에 연결된 다른 Claude Code Remote 환경에도 Windows 환경은 없다. W01~W09는 사용자의 실제 Windows PC에서 수행해야 진행 가능하다. 상세: `docs/results/tool01_demo_v4_result.md`.
+
 ## 현재 미검증 / 미해결
 
 다음은 실제 Windows + Microsoft PowerPoint Desktop 환경에서 확인해야 한다.
